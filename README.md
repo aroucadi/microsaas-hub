@@ -4,23 +4,72 @@
 
 <h4>Master orchestrator, meta-governance engine, and lifecycle router for building micro-SaaS products</h4>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/verify_microsaas_hub.py)
-[![Harnesses: Universal](https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Gemini%20%7C%20Cursor%20%7C%20Windsurf%20%7C%20Codex-purple.svg)](#-quickstart-60-second-install)
-[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
-[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#-validation--quality-gates)
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License: MIT" /></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9+-blue.svg?style=flat-square" alt="Python 3.9+" /></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg?style=flat-square" alt="Standard: Open Agent Skills" /></a>
+  <a href="scripts/verify_microsaas_hub.py"><img src="https://img.shields.io/badge/Dependencies-Zero%20(Stdlib)-green.svg?style=flat-square" alt="Dependencies: Zero" /></a>
+  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Passing-success.svg?style=flat-square" alt="CI Status" /></a>
+</p>
+
+<p>
+  <a href="#-quickstart-60-second-install">Quickstart</a> &middot;
+  <a href="#-system-architecture">Architecture</a> &middot;
+  <a href="#-capabilities-at-a-glance">Capabilities</a> &middot;
+  <a href="#-trigger-to-output-matrix">Routes</a> &middot;
+  <a href="#-validation--quality-gates">Quality Gates</a> &middot;
+  <a href="#-community--governance">Contributing</a>
+</p>
 
 </div>
 
-> ⚡ **Core Operating Axiom:** Evidence before specifications. Specifications before code. Working customer value before feature expansion.
+> [!IMPORTANT]
+> **Core Operating Axiom:** Evidence before specifications. Specifications before code. Working customer value before feature expansion.
 
 **`microsaas-hub`** coordinates autonomous coding agents and founders through the complete micro-SaaS lifecycle. It enforces **multi-dimensional evidence evaluation, contradiction detection, 9-tier autonomy boundaries, and atomic decision logging** to prevent premature code generation.
 
 ---
 
-## Capabilities at a Glance
+## 🎬 Terminal Visual Proof
+
+![microsaas-hub demo](assets/demo.gif)
+
+> [!TIP]
+> Reproducible terminal walkthrough generated via Charm VHS from [`assets/demo.tape`](assets/demo.tape).
+
+---
+
+## 🏗️ System Architecture
+
+`microsaas-hub` enforces a three-layer venture architecture separating meta-governance oversight from specialized execution skills and living audit trails:
+
+```mermaid
+flowchart TD
+    subgraph L1["Layer 1: Supervisory Meta-Governance"]
+        A["Founder Input / Venture Need"] --> B["evaluate_system.py (4D Evidence Sensor)"]
+        B --> C{"Evidence Gate (EIPH & 4h Acid Test)"}
+        C -->|"Contradiction / Stagnant"| D["Circuit Breaker (Kill / Pivot Routing)"]
+    end
+
+    subgraph L2["Layer 2: Execution Capability Graph"]
+        C -->|"Verified"| E["skills/microsaas-discovery (Opportunity Brief)"]
+        E --> F["skills/microsaas-research (Red Team Audit)"]
+        F --> G["skills/microsaas-validation (Mom Test & RAT)"]
+        G --> H["skills/microsaas-product (PR/FAQ & Anti-Slop UI)"]
+        H --> I["skills/microsaas-distribution (pSEO & Viral Hooks)"]
+        I --> J["skills/microsaas-metrics (Net Cash & PMF Test)"]
+    end
+
+    subgraph L3["Layer 3: Living Memory & State (.microsaas/)"]
+        B -.-> K[("events.jsonl (Immutable Event Log)")]
+        J -.-> K
+        K --> L["verify_microsaas_hub.py (State & Replay Engine)"]
+    end
+```
+
+---
+
+## ⚡ Capabilities at a Glance
 
 <table><tbody><tr valign="top">
 <td width="33%">
@@ -85,7 +134,7 @@ Logs event records with evidence IDs, rationales, and state deltas into `.micros
 
 ## 🚀 Quickstart (60-Second Install)
 
-Install `microsaas-hub` into your agent environment with a single command (requires only `git` and Python 3.9+; zero `pip` packages):
+Install `microsaas-hub` into your primary agent harness with a single command (requires only `git` and Python 3.9+; zero external `pip` packages):
 
 ### Google Antigravity
 ```bash
@@ -97,31 +146,39 @@ git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git ~/.gemini/
 git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git ~/.claude/skills/microsaas-hub
 ```
 
-### Gemini CLI
+<details>
+<summary><strong>Secondary Harnesses (Gemini CLI, Cursor, Windsurf, Codex) & Symlink Recipes</strong></summary>
+
+#### Gemini CLI
 ```bash
 git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git ~/.gemini/skills/microsaas-hub
 ```
 
-### Cursor (Workspace)
+#### Cursor (Workspace)
 ```bash
 git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git .cursor/skills/microsaas-hub
 ```
 
-### Windsurf (Workspace)
+#### Windsurf (Workspace)
 ```bash
 git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git .windsurf/skills/microsaas-hub
 ```
 
-### OpenAI Codex
+#### OpenAI Codex
 ```bash
 git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git .agents/skills/microsaas-hub
 ```
 
----
+#### Multi-Harness Symlink Setup (Single Clone)
+If you work across multiple agents on the same workstation, clone once and create symlinks:
 
-## 🎬 Terminal Visual Proof
+```bash
+git clone --depth 1 https://github.com/agent-skills/microsaas-hub.git ~/.agent-skills/microsaas-hub
+ln -s ~/.agent-skills/microsaas-hub ~/.gemini/config/skills/microsaas-hub
+ln -s ~/.agent-skills/microsaas-hub ~/.claude/skills/microsaas-hub
+```
 
-![microsaas-hub demo](assets/demo.gif)
+</details>
 
 ---
 
