@@ -1,27 +1,27 @@
-<div align="center">
+![microsaas-hub banner](assets/banner-v2.svg)
 
-# 🧭 microsaas-hub
+# microsaas-hub
 
-<h4>Master orchestrator, meta-governance engine, and lifecycle router for building micro-SaaS products</h4>
+> Master orchestrator, meta-governance engine, and 7-tier lifecycle router for building micro-SaaS products. · **7 GOVERNANCE TIERS** · 16 LIFECYCLE STEPS · **0 CODE W/O PROOF** · 7-TIER METAGOVERNANCE · SPEC-DRIVEN DEV.
 
-<p>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License: MIT" /></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9+-blue.svg?style=flat-square" alt="Python 3.9+" /></a>
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg?style=flat-square" alt="Standard: Open Agent Skills" /></a>
-  <a href="scripts/verify_microsaas_hub.py"><img src="https://img.shields.io/badge/Dependencies-Zero%20(Stdlib)-green.svg?style=flat-square" alt="Dependencies: Zero" /></a>
-  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Passing-success.svg?style=flat-square" alt="CI Status" /></a>
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
+
+<p align="center">
+  <a href="https://github.com/aroucadi/microsaas-hub/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-8b5cf6?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/microsaas-hub/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-10b981?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/microsaas-hub">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
 </p>
 
-<p>
-  <a href="#-quickstart-60-second-install">Quickstart</a> &middot;
-  <a href="#-system-architecture">Architecture</a> &middot;
-  <a href="#-capabilities-at-a-glance">Capabilities</a> &middot;
-  <a href="#-trigger-to-output-matrix">Routes</a> &middot;
-  <a href="#-validation--quality-gates">Quality Gates</a> &middot;
-  <a href="#-community--governance">Contributing</a>
-</p>
-
-</div>
+---
 
 > [!IMPORTANT]
 > **Core Operating Axiom:** Evidence before specifications. Specifications before code. Working customer value before feature expansion.
