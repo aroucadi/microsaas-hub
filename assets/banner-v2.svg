@@ -40,7 +40,7 @@
 
   <!-- Top Metadata Row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">MICROSAAS-HUB / MAIN / VENTURE ARCHITECTURE & 7-TIER METAGOVERNANCE ROUTER</text>
+    <text x="80" y="52" class="dim">MICROSAAS-HUB / MAIN / VENTURE ARCHITECTURE &amp; 7-TIER METAGOVERNANCE ROUTER</text>
     <text x="1840" y="52" text-anchor="end" class="muted">github.com/aroucadi/microsaas-hub</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
@@ -98,7 +98,7 @@
       <text x="24" y="60" class="muted">Prevents premature coding with strict phase gates</text>
       <text x="600" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">SPEC-DRIVEN DEV (SDD)</text>
-      <text x="624" y="60" class="muted">PRD -> Data Model -> Walking Skeleton pipeline</text>
+      <text x="624" y="60" class="muted">PRD -&gt; Data Model -&gt; Walking Skeleton pipeline</text>
       <text x="1200" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="40" class="white" font-weight="800" letter-spacing="1.5">4D EVIDENCE EVALUATION</text>
       <text x="1224" y="60" class="muted">Empirical validation before writing database tables</text>
@@ -110,7 +110,7 @@
       <text x="624" y="116" class="muted">Blocks generic UI templates and purple AI gradients</text>
       <text x="1200" y="96" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="96" class="white" font-weight="800" letter-spacing="1.5">UNIT ECONOMICS AUDITOR</text>
-      <text x="1224" y="116" class="muted">Stripe fee & fulfillment margin reality checks</text>
+      <text x="1224" y="116" class="muted">Stripe fee &amp; fulfillment margin reality checks</text>
     </g>
   </g>
 
